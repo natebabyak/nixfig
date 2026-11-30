@@ -49,6 +49,7 @@ in
       code-cursor
       codex
       go
+      gcc
       git
       ripgrep
       fd
